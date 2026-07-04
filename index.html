@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frost &amp; Foam ❄️ — a cozy mountain adventure</title>
+  <meta name="description" content="Track the stars. Shred the slopes. Survive the freeze. A cozy four-season text adventure on the Alpine Boardwalk." />
+  <meta name="theme-color" content="#a8d8ea" />
+
+  <!-- Fonts: Fredoka (headings) + Nunito (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄️</text></svg>" />
+</head>
+<body data-season="Winter">
+  <!-- Background: watercolour blobs + particle canvas -->
+  <div id="bg"></div>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <canvas id="particles"></canvas>
+
+  <div id="toasts"></div>
+
+  <div id="app">
+    <!-- Heads-up display -->
+    <header id="hud" class="hidden">
+      <span class="hud-chip season" id="seasonChip">❄️ Winter · Day 1</span>
+      <div class="stamina-wrap">
+        <div class="stamina-label">Stamina <span id="staminaText">30/30</span></div>
+        <div class="stamina-track"><div class="stamina-fill" id="staminaFill"></div></div>
+      </div>
+      <span class="hud-chip tokens" id="tokenChip">🪙 0</span>
+      <button class="dex-btn" id="dexBtn">📖 Pokédex</button>
+    </header>
+
+    <!-- Scene banner -->
+    <section id="scene"></section>
+
+    <!-- Story / dialogue -->
+    <section id="story"></section>
+
+    <!-- Choice cards -->
+    <section id="choices"></section>
+
+    <footer class="fineprint">
+      Made by Claire 💙 · Built with HTML, CSS &amp; JavaScript<br />
+      A fan project for fun — not affiliated with or endorsed by Nintendo / The Pokémon Company. Pokémon names belong to their owners.
+    </footer>
+  </div>
+
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>
